@@ -1,4 +1,4 @@
-# shapecurv — courbure d'un espace de formes à partir d'une seule énergie W
+# shapecurv — courbure d'un espace de formes à partir d'une seule énergie W -
 
 Implémentation minimale (Python + JAX, float64) de
 
