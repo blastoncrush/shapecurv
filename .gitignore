@@ -1,0 +1,10 @@
+# environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# notebooks : points de sauvegarde automatiques
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
