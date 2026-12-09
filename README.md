@@ -33,6 +33,7 @@ apps/
   sphere_curvature.py   courbure près d'une coque sphérique (figures 3 et 4 du papier)
   wasserstein_gaussians.py  courbure de W₂ (gaussiennes de R²) avec un solveur de
                         transport optimal pour seul ingrédient (~3 s)
+  tau_tradeoff.py       compromis consistance / arrondi en τ : modèle a τ^p + b τ^-(1+2β), τ optimal
 tests/
   test_shapecurv.py     Kendall, espace plat, identités de R, coque sphérique
 notebooks/
